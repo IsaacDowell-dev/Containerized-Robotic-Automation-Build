@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Python Controller</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='styles/index.css')}}">
+</head>
+
+<body>
+
+    <div class="title">
+        <div style="font-size:75px;">C.R.A.B.</div>
+        <div style="font-size:50px;">Containzerized-Robotic-Automation-Build</div>
+    </div>
+
+    <div class="statusBar">
+        <div class="statusIcon" id="statusElm">
+            PLC Communication
+        </div>
+    </div>
+
+    <div style="height: 20px"> </div>
+
+    <div class="buttonsDiv">
+        <button 
+            class="button start_button"
+            onclick="start()"
+        >
+            Start
+        </button>
+
+        <button 
+            class="button stop_button"
+            onclick="stop()"
+        >
+            Stop
+        </button>
+
+        <!-- <button onclick="health()">Health</button> -->
+    </div>
+
+    <script>
+        function start() {
+            fetch("/start", {
+                method: "POST"
+            })
+            .then(response => response.text())
+            .then(data => console.log(data))
+        }
+
+        function stop() {
+            fetch("stop", {
+                method: "POST"
+            })
+            .then(response => response.text())
+            .then(data => console.log(data))
+        }
+
+        function health() {
+            fetch("health", {
+                method: "GET"
+            })
+            .then(response => response.text())
+            .then(data => console.log(data))
+        }
+
+        const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+        async function pingHealth() {
+            while(true){
+                await delay(2000);
+                response = health();
+                const statusElm = document.getElementById("statusElm");
+                if(response && response.data == "True")
+                {
+                    statusElm.style.backgroundColor = "rgb(70, 200, 70)";
+                    console.log("Health check passed");
+                }
+                else
+                {
+                    statusElm.style.backgroundColor = "rgb(200, 70, 70)";
+                    console.log("Health check failed");
+                }
+            }
+        }
+
+        pingHealth();
+    </script>
+
+</body>
+</html>

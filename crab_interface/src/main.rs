@@ -12,12 +12,13 @@ use serde_json;
 use std::sync::mpsc::{Receiver, TryRecvError};
 use std::time::Duration;
 
-mod plc_comm;
-use plc_comm::{read_plc_tags};
+// mod plc_comm;
+// use plc_comm::{read_plc_tags};
 
-#[tokio::main]
-async fn main() {
-    read_plc_tags();
+// #[tokio::main()]
+// async fn main() {
+fn main(){
+    // read_plc_tags();
 
     let native_options = eframe::NativeOptions::default();
     
