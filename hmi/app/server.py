@@ -1,10 +1,9 @@
 from flask import Flask, render_template
-from pymodbus.client import ModbusUdpClient
-from pymodbus.exceptions import ModbusException
+from pycomm3 import LogixDriver
 
 app = Flask(__name__)
 
-client = ModbusUdpClient(host="192.168.6.32", port=44818)
+controlPLCIP = "192.168.6.32"
 
 @app.route("/")
 def home():
@@ -14,13 +13,25 @@ def home():
 def start():
     print("Starting...")
 
-    return "Started"
+    try:
+        with LogixDriver(controlPLCIP) as controlPLC:
+            controlPLC.write(("PLC_IN_6", True))
+            return "Started"
+    except Exception as e:
+        print(e)
+        return e
 
 @app.route("/stop", methods=["POST"])
 def stop():
     print("Stopping...")
 
-    return "Stopped"
+    try:
+        with LogixDriver(controlPLCIP) as controlPLC:
+            controlPLC.write(("PLC_IN_7", False))
+            return "Stopped"
+    except Exception as e:
+        print(e)
+        return e
 
 @app.route("/health", methods=["GET"])
 def healthRequest():
@@ -28,18 +39,15 @@ def healthRequest():
 
 def healthCheck():
     try:
-        if not client.connect():
-            print("[PLC Comm Err]: Connection failed")
-            return False
-
-        response = client.read_holding_registers(address = 0, count = 1, device_id = 0)
-        if response.isError():
-            print(f"[PLC Comm Err]: {response}")
-            return False
-
-        print(f"[PLC Comm OK]: {response}")
-    except ModbusException as err:
-        print(f"[MODBUS Err]: {err}")
+        with LogixDriver(controlPLCIP) as controlPLC:
+            if controlPLC.connected:
+                print("Connected")
+                return True
+            else:
+                print("Failed to connect")
+                return False
+    except Exception as err:
+        print(err)
         return False
 
 if __name__ == "__main__":

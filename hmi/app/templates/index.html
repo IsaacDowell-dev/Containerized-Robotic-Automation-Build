@@ -34,8 +34,6 @@
         >
             Stop
         </button>
-
-        <!-- <button onclick="health()">Health</button> -->
     </div>
 
     <script>
@@ -55,29 +53,28 @@
             .then(data => console.log(data))
         }
 
-        function health() {
-            fetch("health", {
-                method: "GET"
-            })
-            .then(response => response.text())
-            .then(data => console.log(data))
-        }
-
         const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
         async function pingHealth() {
             while(true){
                 await delay(2000);
-                response = health();
-                const statusElm = document.getElementById("statusElm");
-                if(response && response.data == "True")
-                {
-                    statusElm.style.backgroundColor = "rgb(70, 200, 70)";
-                    console.log("Health check passed");
-                }
-                else
-                {
-                    statusElm.style.backgroundColor = "rgb(200, 70, 70)";
-                    console.log("Health check failed");
+                try{
+                    const response = await fetch("health", {method: "GET"})
+                    // console.log(response.text().data);
+                    const text = await response.text();
+                    console.log(text);
+
+                    if(text == "True")
+                    {
+                        statusElm.style.backgroundColor = "rgb(70, 200, 70)";
+                        console.log("Health check passed");
+                    }
+                    else
+                    {
+                        statusElm.style.backgroundColor = "rgb(200, 70, 70)";
+                        console.log("Health check failed");
+                    }
+                }catch{
+                    console.log("Error in health ping");
                 }
             }
         }
