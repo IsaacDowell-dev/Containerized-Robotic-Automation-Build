@@ -73,8 +73,8 @@
                         statusElm.style.backgroundColor = "rgb(200, 70, 70)";
                         console.log("Health check failed");
                     }
-                }catch{
-                    console.log("Error in health ping");
+                }catch (error) {
+                    console.log("Health ping error: ", error);
                 }
             }
         }
