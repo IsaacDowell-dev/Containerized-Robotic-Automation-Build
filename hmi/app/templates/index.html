@@ -12,74 +12,113 @@
         <div style="font-size:50px;">Containzerized-Robotic-Automation-Build</div>
     </div>
 
-    <div class="statusBar">
-        <div class="statusIcon" id="statusElm">
-            PLC Communication
+    <div class="statuses">
+        <div class="statusBar">
+            <div class="statusIcon" id="controlStatusElm">
+                PLC Communication
+            </div>
+        </div>
+
+        <div class="statusBar">
+            <div class="statusIcon" id="robotStatusElm">
+                Robot PLC
+            </div>
+        </div>
+
+        <div class="statusBar">
+            <div class="statusIcon" id="hatStatusElm">
+                HAT PLC
+            </div>
         </div>
     </div>
 
     <div style="height: 20px"> </div>
 
-    <div class="buttonsDiv">
-        <button 
-            class="button start_button"
-            onclick="start()"
-        >
-            Start
-        </button>
-
-        <button 
-            class="button stop_button"
-            onclick="stop()"
-        >
-            Stop
-        </button>
-    </div>
-
     <script>
-        function start() {
-            fetch("/start", {
-                method: "POST"
-            })
-            .then(response => response.text())
-            .then(data => console.log(data))
-        }
-
-        function stop() {
-            fetch("stop", {
-                method: "POST"
-            })
-            .then(response => response.text())
-            .then(data => console.log(data))
-        }
-
         const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-        async function pingHealth() {
+
+        async function pingRobot(){
+            const robotStatusElm = document.getElementById("robotStatusElm");
             while(true){
                 await delay(2000);
                 try{
-                    const response = await fetch("health", {method: "GET"})
+                    const response = await fetch("health/robot", {method: "GET"})
                     // console.log(response.text().data);
                     const text = await response.text();
-                    console.log(text);
+                    console.log("Robot: ", text);
 
                     if(text == "True")
                     {
-                        statusElm.style.backgroundColor = "rgb(70, 200, 70)";
-                        console.log("Health check passed");
+                        robotStatusElm.style.backgroundColor = "rgb(70, 200, 70)";
+                        console.log("Robot check passed");
                     }
                     else
                     {
-                        statusElm.style.backgroundColor = "rgb(200, 70, 70)";
-                        console.log("Health check failed");
+                        robotStatusElm.style.backgroundColor = "rgb(200, 70, 70)";
+                        console.log("Robot check failed");
                     }
                 }catch (error) {
-                    console.log("Health ping error: ", error);
+                    console.log("Robot ping error: ", error);
                 }
             }
         }
 
-        pingHealth();
+        async function pingControl(){
+            const controlStatusElm = document.getElementById("controlStatusElm");
+            while(true){
+                await delay(2000);
+                try{
+                    const response = await fetch("health/control", {method: "GET"})
+                    // console.log(response.text().data);
+                    const text = await response.text();
+                    console.log("Ping: ", text);
+
+                    if(text == "True")
+                    {
+                        controlStatusElm.style.backgroundColor = "rgb(70, 200, 70)";
+                        console.log("Control check passed");
+                    }
+                    else
+                    {
+                        controlStatusElm.style.backgroundColor = "rgb(200, 70, 70)";
+                        console.log("Control check failed");
+                    }
+                }catch (error) {
+                    console.log("Control ping error: ", error);
+                }
+            }
+        }
+
+        async function pingHat(){
+            const hatStatusElm = document.getElementById("hatStatusElm");
+            while(true){
+                await delay(2000);
+                try{
+                    const response = await fetch("health/hat", {method: "GET"})
+                    // console.log(response.text().data);
+                    const text = await response.text();
+                    console.log("HAT: ", text);
+
+                    if(text == "True")
+                    {
+                        hatStatusElm.style.backgroundColor = "rgb(70, 200, 70)";
+                        console.log("Hat check passed");
+                    }
+                    else
+                    {
+                        hatStatusElm.style.backgroundColor = "rgb(200, 70, 70)";
+                        console.log("Hat check failed");
+                    }
+                }catch (error) {
+                    console.log("HAT ping error: ", error);
+                }
+            }
+        }
+
+        // pingHealth();
+        pingRobot();
+        pingControl();
+        pingHat();
     </script>
 
 </body>
