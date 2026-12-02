@@ -2,19 +2,15 @@ from pycomm3 import LogixDriver, CommError
 from sense_hat import SenseHat
 from datetime import datetime
 import time
-import os
-from dotenv import load_dotenv
 import requests
 
 from loggerclient import LoggerClient, LoggerConfig
 
-""" Environment variables """
-load_dotenv()
-PLC_IP = os.getenv("CONTROLLER_PLC")
+PLC_IP = "192.168.6.32" 
 LOGGER_CONFIG = LoggerConfig(
     service_name = "imu-temperature-reader",
-    log_ingest_url = os.getenv("LOGGING_INGEST_URL"),
-    host_ip = os.getenv("HOST_IP"),
+    log_ingest_url = "http://192.168.5.23:8000/api/ingest/batch",
+    host_ip = "192.168.5.23",
     # Dont update default batch size, flush interval, and max queue size values (100, 5.0 10000)
 )
 
@@ -28,7 +24,7 @@ NOMINAL_TEMP = 45
 WARM_TEMP = 50
 
 """ Variable containing the previous state of the temperaure """
-previous_temp_state: str = "NOMINAL"
+previous_temp_state: str = ""
 
 # Evaluates the current temperature reading
 def eval_temp_state(temp_c):
@@ -56,9 +52,11 @@ def run(plc):
         status = eval_temp_state(temp_c)
 
         # Write the current temperature as an integer to the Controller PLC
-        plc.write('SenseHAT_Temperature_Value', temp_c)
+        plc.write(('SenseHAT_Temperature_Value', int(temp_c)))
+        print("Successfully wrote to plc")
 
         # Evaluate information and log it to the database
+        print("Logging temperature")
         post_logs(temp_c, temp_f, status)
 
         time.sleep(1)
@@ -67,19 +65,27 @@ def run(plc):
 LOGGING PROCESS: posts a log object to the logging api
 """
 def post_logs(temp_c, temp_f, status):
+    global previous_temp_state
+
     # Evaluate if the current temperature state is 
-    if status != prev_temp_state:
+    if status != previous_temp_state:
         # Log and update the new temp state
-        prev_temp_state = status
+        previous_temp_state = status
         if status == "NOMINAL":
             logger.info(f"Current temperature state is {status} at a temperature of {temp_f} F ({temp_c} C).")
+            print("Uploaded temperature level NOMINAL")
         elif status == "HOT":
-            logger.warning(f"Current temperature state is {status} at a temperature of {temp_f} F ({temp_c} C).")
+            logger.info(f"Current temperature state is {status} at a temperature of {temp_f} F ({temp_c} C).")
+            print("Uploaded temperature level HAT")
         else:
             logger.info(f"Current temperature state is {status} at a temperature of {temp_f} F ({temp_c} C), system entering locked state.")
+            print("Uploaded temperature level CRITICAL")
     
 # Starting point of the program
 def main():
+    global previous_temp_state
+    previous_temp_state = ""
+
     try:
         with LogixDriver(PLC_IP) as plc:
             run(plc)
@@ -87,6 +93,7 @@ def main():
         logger.critical("Unable to connect to the PLC, shutting down.")
     except Exception as err:
         logger.error("An unexpected error occurred, shutting down.")
+        print(err)
     except KeyboardInterrupt:
         logger.info("Experienced keyboard interrupt, shutting down.")
 

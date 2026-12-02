@@ -42,11 +42,11 @@ class LoggerClient:
     """ Log a message; queues the log for sending and is non-blocking """
     def log(self, status: LogLevel, log_body: str):
         entry = {
-            "recorded_at": datetime.now(UTC).isostring(),
+            "recorded_at": datetime.now(UTC).isoformat(),
             "level": status.value,
-            "source": self.config.service_name,
+            "service": self.config.service_name,
             "log_body": log_body,
-            "host": config.host_ip,
+            "host": self.config.host_ip,
         }
 
         try:
@@ -96,21 +96,27 @@ class LoggerClient:
 
         # Send the batch to the batch log ingest api endpoint
         try:
+            print("Uploading log")
+            logs = {"logs": batch}
             response = requests.post(
-                f"{self.config.log_ingest_url}/ingest/batch",
-                json={"logs": batch},
+                f"{self.config.log_ingest_url}",
+                json=logs,
                 timeout=5.0,
             )
 
             if response.status_code != 200:
                 # Re-queue failed logs
+                print(f"Response status code: {response.status_code}")
+                print("Failed to upload log, trying again")
                 for entry in batch:
                     try:
                         self._queue.put_nowait(entry)
                     except queue.Full:
                         break
+            print("Log uploaded successfully")
         except requests.RequestException:
             # Network error - re-queue logs
+            print("Network error")
             for entry in batch:
                 try:
                     self._queue.put_nowait(entry)

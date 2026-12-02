@@ -11,20 +11,17 @@ from loggerclient import LoggerClient, LoggerConfig
 # Establish the logger config using environment vars
 LOGGER_CONFIG = LoggerConfig(
     service_name= "plc-bridge",
-    log_ingest_url= os.getenv("LOGGING_INGEST_URL"),
-    host_ip= os.getenv("HOST_IP"),
+    log_ingest_url= "http://192.168.5.23:8000/api/ingest/batch",
+    host_ip= "192.168.5.23",
     # Exclude the batch size, flush interval, and max queue size for default values (100, 5.0, 10000)
 )
 
-# Load environment variables
-load_dotenv()
-
 # Configurations
-CONTROLLER_PLC = os.getenv("CONTROLLER_PLC")
-ROBOT_PLC = os.getenv("ROBOT_PLC")
-POLL_INTERVALL = os.getenv("POLL_INTERVAL", 0.5)
-KEEPALIVE_INTERVAL = os.getenv("KEEPALIVE_INTERVAL", 30)
-CONNECTION_TIMEOUT = os.getenv("CONNECTION_TIMEOUT", 10)
+CONTROLLER_PLC = "192.168.6.32"
+ROBOT_PLC = "192.168.6.43"
+POLL_INTERVALL = 0.5
+KEEPALIVE_INTERVAL = 30
+CONNECTION_TIMEOUT = 10
 
 # Tag mappings (source_tag_on_controller, target_tag_on_robot)
 TAG_MAP = {
@@ -36,10 +33,10 @@ TAG_MAP = {
 
 """ PLC BRIDGE CLASS """
 class PlcBridge:
-    def __init__(self, controller: str, robot: str, logger: LoggerClient):
+    def __init__(self, controller_ip: str, robot_ip: str, logger: LoggerClient):
         # Init the logix driver connections to both plcs
-        self.controller = LogixDriver(controller, init_tags=True)
-        self.robot = LogixDriver(robot, init_tags=True)
+        self.controller = LogixDriver(controller_ip, init_tags=True)
+        self.robot = LogixDriver(robot_ip, init_tags=True)
         # Keep track of the last activity from either plc
         self._last_activity = 0.0
         self.logger = logger
@@ -90,6 +87,7 @@ class PlcBridge:
         # 1. Read tag from the controller plc
         source_tags = [t[0] for t in TAG_MAP] # array of allfirst tags in the TAG_MAP array
         results = self.controller.read(*source_tags)
+        print(f"Tags: {source_tags}")
         if not isinstance(results, list):
             # If only one tag was read, create a single tag array
             results = [results]
@@ -125,8 +123,9 @@ class PlcBridge:
                 # Log the connection error and try to reconnect
                 self.logger.error(f"An error occurred when trying to connect to one of the PLCs. {e}")
                 self._reconnect()
-            except Exception:
+            except Exception as err:
                 # Log the unexpected error that occurred
+                print(err)
                 self.logger.error("An unexpected error occurred, pausing main control loop for 1 second.")
                 time.sleep(1)
 

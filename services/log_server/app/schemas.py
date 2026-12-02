@@ -1,5 +1,5 @@
 from datetime import datetime
-
+from typing import List
 from pydantic import BaseModel, Field, ConfigDict
 
 """ LOG SCHEMA DEFINITIONS """
@@ -16,6 +16,9 @@ class LogBase(BaseModel):
 class LogCreate(LogBase):
     pass
 
+class BatchLogCreate(BaseModel):
+    logs: List[LogCreate]
+
 # Server response model when querying a log
 class LogResponse(LogBase):
     # model_config = ConfigDict(from_attributes=True)
@@ -24,7 +27,7 @@ class LogResponse(LogBase):
 
 # Server response model for a batch of logs being added
 class BatchLogResponse(BaseModel):
-    logs: List[LogResponse]
+    status: str
 
 # Paginated collection of logs
 # class PaginatedLogResponse(BaseModel):
