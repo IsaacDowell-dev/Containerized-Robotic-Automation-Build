@@ -1,0 +1,378 @@
+Starting
+[info] (plc-bridge): Starting PLC bridge program...
+[info] (plc-bridge): Starting Robot PLC Writer Thread.
+[info] (plc-bridge): Starting Controller PLC Reader Thread.
+[info] (plc-bridge): Connected to the Controller PLC at IP:192.168.6.32
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Connected to the Robot Arm PLC at IP:192.168.6.43
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': True, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': True, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': True}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': True}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': True}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': True}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': True}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': True}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': True, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': True, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+Uploading log
+Log uploaded successfully
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
+[info] (plc-bridge): Collected tags: {'START': False, 'STOP': False, 'GREEN': False, 'ORANGE': False}
