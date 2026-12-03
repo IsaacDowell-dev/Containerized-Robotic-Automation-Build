@@ -96,46 +96,62 @@ NOTE: For simplicity of network setup, these instructions assume the user is usi
 - Ensure the Robot Arm is on, and currently waiting for input on line 100 of its program. 
 
 ### Deployment: 
-SSH into the workstation 2 Sense HAT Raspberry Pi (192.168.5.23) and HMI Raspberry Pi (192.168.5.22) on two separate terminals. 
-
+1. SSH into the workstation 2 Sense HAT Raspberry Pi (192.168.5.23) and HMI Raspberry Pi (192.168.5.22) on two separate terminals. 
 ```
 ssh admin@<RPI_IP> 
-accept all 
-enter password 
-// In each terminal, pull the source code from the remote GitHub repository. 
+// accept all 
+// enter password
+```
+2. In each terminal, pull the source code from the remote GitHub repository. 
+```
 git clone https://github.com/IsaacDowell-dev/Containerized-Robotic-Automation- Build.git 
 ```
 
 ### Build: Sense HAT Pi 
-In the Sense HAT Raspberry Pi SSH terminal, change the current directory to the project directory. 
+1. In the Sense HAT Raspberry Pi SSH terminal, change the current directory to the project directory. 
 
 ```
-cd Containerized-Robotic-Automation-Build/ 
-// Start the Logging Aggregation Service. 
+cd Containerized-Robotic-Automation-Build/
+```
+
+2. Start the Logging Aggregation Service. 
+```
 ./services/log_server/startup.sh 
-// Start the Temperature Reading Service. 
+```
+
+3. Start the Temperature Reading Service. 
+```
 ./services/temperature_reading_microservice/startup.sh 
-// Start the PLC Bridge Service. 
+```
+
+4. Start the PLC Bridge Service. 
+```
 ./services/plc_bridge/startup.sh 
 ```
 
 ### Build HMI Pi: 
-In the HMI Raspberry Pi terminal, change the current directory to the project directory. 
+1. In the HMI Raspberry Pi terminal, change the current directory to the project directory. 
 
 ```
-cd Containerized-Robotic-Automation-Build/ 
-// Start the Health Monitor GUI Server. 
-./services/hmi/startup.sh 
-// On the physical HMI, log into the desktop and open Firefox. Open the url “http://localhost:5000” 
+cd Containerized-Robotic-Automation-Build/
 ```
+
+2. Start the Health Monitor GUI Server. 
+```
+./services/hmi/startup.sh 
+```
+
+3. On the physical HMI, log into the desktop and open Firefox. Open the url http://localhost:5000
 
 ### Shutting the System Down: 
+1. In the Sense HAT Raspberry Pi terminal, run the following commands: 
 ```
-// In the Sense HAT Raspberry Pi terminal, run the following commands: 
 ./services/temperature_reading_microservice/cleanup.sh 
 ./services/plc_bridge/cleanup.sh 
 ./services/log_server/cleanup.sh 
+```
 
-// In the HMI Raspberry Pi terminal, run the following command: 
+2. In the HMI Raspberry Pi terminal, run the following command:
+```
 ./services/hmi/cleanup.sh 
 ```
