@@ -76,14 +76,66 @@ Due to time limitations, we plan on excluding the implementation of Docker Swarm
 ### Under 3-Minute Reboot/Launch Reproducibility
 - The system will fully boot in under 2 minutes. 
 - The system will boot by running a start-up script on the Sense HAT Raspberry Pi and HMI Raspberry Pi. 
+- The system can be replicated entirely from source code backed up to GitHub. 
 
 ## UML Diagrams
 
-### System Architecture: Deployment Diagram
+### System Architecture: Socket-Focused Deployment Diagram
 ![System Architecture: Deployment Diagram](images/CRAB_DeploymentDiagram.png)
 
-### Sense HAT Raspberry Pi Bridge: Component Diagram
-![Sense HAT Raspberry Pi Bridge: Component Diagram](images/CRAB_HATRPiBridge.png)
+### System Architecture: Network Diagram
+![System Architecture: Network Diagram](images/CRAB_NetworkDiagram.png)
 
-### HMI Raspberry Pi Status Indicator: Component Diagram
-![HMI Raspberry Pi Status Indicator: Component Diagram](images/CRAB_HMIPiStatusIndicator.png)
+### System Architecture: Component Diagram
+![System Architecture: Component Diagram](images/CRAB_ComponentDiagram.png)
+
+## Build Instructions
+### Preface: 
+NOTE: For simplicity of network setup, these instructions assume the user is using a lab computer that is connected to the classroom Sandbox network. If the user’s laptop has access to the Sandbox_AP network, these instructions still apply. 
+- Ensure Controller PLC (192.168.6.32) is on and running the ladder logic program. 
+- Ensure the Robot Arm is on, and currently waiting for input on line 100 of its program. 
+
+### Deployment: 
+SSH into the workstation 2 Sense HAT Raspberry Pi (192.168.5.23) and HMI Raspberry Pi (192.168.5.22) on two separate terminals. 
+
+```
+ssh admin@<RPI_IP> 
+accept all 
+enter password 
+// In each terminal, pull the source code from the remote GitHub repository. 
+git clone https://github.com/IsaacDowell-dev/Containerized-Robotic-Automation- Build.git 
+```
+
+### Build: Sense HAT Pi 
+In the Sense HAT Raspberry Pi SSH terminal, change the current directory to the project directory. 
+
+```
+cd Containerized-Robotic-Automation-Build/ 
+// Start the Logging Aggregation Service. 
+./services/log_server/startup.sh 
+// Start the Temperature Reading Service. 
+./services/temperature_reading_microservice/startup.sh 
+// Start the PLC Bridge Service. 
+./services/plc_bridge/startup.sh 
+```
+
+### Build HMI Pi: 
+In the HMI Raspberry Pi terminal, change the current directory to the project directory. 
+
+```
+cd Containerized-Robotic-Automation-Build/ 
+// Start the Health Monitor GUI Server. 
+./services/hmi/startup.sh 
+// On the physical HMI, log into the desktop and open Firefox. Open the url “http://localhost:5000” 
+```
+
+### Shutting the System Down: 
+```
+// In the Sense HAT Raspberry Pi terminal, run the following commands: 
+./services/temperature_reading_microservice/cleanup.sh 
+./services/plc_bridge/cleanup.sh 
+./services/log_server/cleanup.sh 
+
+// In the HMI Raspberry Pi terminal, run the following command: 
+./services/hmi/cleanup.sh 
+```
